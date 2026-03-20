@@ -1,0 +1,1752 @@
+[
+  {
+    "name": "Aman Khan",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ayush Mhatre",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jamie Overton",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prashant Veer",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ramakrishna Ghosh",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shivam Dube",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shreyas Gopal",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Zak Foulkes",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ajay Mandal",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ashutosh Sharma",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Axar Patel",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Madhav Tiwari",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Glenn Phillips",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jason Holder",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Manav Suthar",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nishant Sindhu",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rahul Tewatia",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rashid Khan",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Washington Sundar",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Anukul Roy",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Cameron Green",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Daksh Kamra",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rachin Ravindra",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sunil Narine",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Arshin Kulkarni",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mitchell Marsh",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shahbaz Ahmed",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Wanindu Hasaranga",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Atharva Ankolekar",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Corbin Bosch",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Hardik Pandya",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mayank Rawat",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mitchell Santner",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Naman Dhir",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Raj Bawa",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tilak Varma",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Will Jacks",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Azmatullah Omarzai",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Cooper Connolly",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Marco Jansen",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Marcus Stoinis",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Musheer Khan",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shashank Singh",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Suryansh Shedge",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Donovan Ferreira",
+    "previous_team": "Rajasthan Royals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "previous_team": "Rajasthan Royals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sam Curran",
+    "previous_team": "Rajasthan Royals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jacob Bethell",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kanishk Chouhan",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Krunal Pandya",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mangesh Yadav",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Romario Shepherd",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Venkatesh Iyer",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vihaan Malhotra",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Abhishek Sharma",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Brydon Carse",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Harsh Dubey",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jack Edwards",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kamindu Mendis",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Liam Livingstone",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nitish Kumar Reddy",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shivam Mavi",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Dewald Brevis",
+    "previous_team": "Chennai Super Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Matthew Short",
+    "previous_team": "Chennai Super Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sarfaraz Khan",
+    "previous_team": "Chennai Super Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ben Duckett",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "David Miller",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Karun Nair",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nitish Rana",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Pathum Nissanka",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prithvi Shaw",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sahil Parakh",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sameer Rizvi",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tristan Stubbs",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "M Shahrukh Khan",
+    "previous_team": "Gujarat Titans",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sai Sudharsan",
+    "previous_team": "Gujarat Titans",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shubman Gill",
+    "previous_team": "Gujarat Titans",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ajinkya Rahane",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Angkrish Raghuvanshi",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Finn Allen",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Manish Pandey",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rahul Tripathi",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ramandeep Singh",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rinku Singh",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rovman Powell",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sarthak Ranjan",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Abdul Samad",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Aiden Markram",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Akshat Raghuwanshi",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ayush Badoni",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Himmat Singh",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Matthew Breetzke",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mukul Choudhary",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Danish Malewar",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rohit Sharma",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sherfane Rutherford",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Suryakumar Yadav",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Harnoor Singh",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mitchell Owen",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nehal Wadhera",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Priyansh Arya",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Pyla Avinash",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shreyas Iyer",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Aman Rao",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ravi Singh",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Riyan Parag",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shimron Hetmyer",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shubham Dubey",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vaibhav Sooryavanshi",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Yashasvi Jaiswal",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Devdutt Padikkal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rajat Patidar",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tim David",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Virat Kohli",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Aniket Verma",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ravichandran Smaran",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Travis Head",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Akeal Hosein",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Anshul Kamboj",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Gurjapneet Singh",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Khaleel Ahmed",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Matt Henry",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mukesh Choudhary",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nathan Ellis",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Noor Ahmad",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rahul Chahar",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Auqib Nabi",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Dushmantha Chameera",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kuldeep Yadav",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kyle Jamieson",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Lungi Ngidi",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mitchell Starc",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mukesh Kumar",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "T Natarajan",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tripurana Vijay",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vipraj Nigam",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Arshad Khan",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ashok Sharma",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Gurnoor Brar",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ishant Sharma",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jayant Yadav",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kagiso Rabada",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Luke Wood",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mohammed Siraj",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prasidh Krishna",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prithvi Raj",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sai Kishore",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Akash Deep",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Blessing Muzarabani",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Harshit Rana",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kartik Tyagi",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Matheesha Pathirana",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prashant Solanki",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Umran Malik",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vaibhav Arora",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Varun Chakravarthy",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Akash Singh",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Anrich Nortje",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Arjun Tendulkar",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Avesh Khan",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Digvesh Rathi",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Manimaran Siddharth",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mayank Yadav",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mohammed Shami",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mohsin Khan",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Naman Tiwari",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prince Yadav",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "AM Ghazanfar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ashwani Kumar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Deepak Chahar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mayank Markande",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Mohd Izhar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Raghu Sharma",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shardul Thakur",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Trent Boult",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Arshdeep Singh",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ben Dwarshuis",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Harpreet Brar",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Lockie Ferguson",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Praveen Dubey",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vijaykumar Vyshak",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vishal Nishad",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Xavier Bartlett",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Yash Thakur",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Yuzvendra Chahal",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Adam Milne",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Brijesh Sharma",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jofra Archer",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kuldeep Sen",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kwena Maphaka",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nandre Burger",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ravi Bishnoi",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sandeep Sharma",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sushant Mishra",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tushar Deshpande",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vignesh Puthur",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Yash Raj Punja",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Yudhvir Singh",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Abhinandan Singh",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Bhuvneshwar Kumar",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jacob Duffy",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Josh Hazlewood",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nuwan Thushara",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rasikh Salam",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Satvik Deswal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Suyash Sharma",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Swapnil Singh",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vicky Ostwal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Yash Dayal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Amit Kumar",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Eshan Malinga",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Harshal Patel",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jaydev Unadkat",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Krains Fuletra",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Onkar Tarmale",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Pat Cummins",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Praful Hinge",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sakib Hussain",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Shivang Kumar",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Zeeshan Ansari",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kartik Sharma",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "MS Dhoni",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ruturaj Gaikwad",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Sanju Samson",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Urvil Patel",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Abishek Porel",
+    "previous_team": "Delhi Capitals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "KL Rahul",
+    "previous_team": "Delhi Capitals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Anuj Rawat",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jos Buttler",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Kumar Kushagra",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tom Banton",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tejasvi Dahiya",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Tim Seifert",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Josh Inglis",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Nicholas Pooran",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Rishabh Pant",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Quinton de Kock",
+    "previous_team": "Mumbai Indians",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Robin Minz",
+    "previous_team": "Mumbai Indians",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ryan Rickelton",
+    "previous_team": "Mumbai Indians",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Prabhsimran Singh",
+    "previous_team": "Punjab Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Vishnu Vinod",
+    "previous_team": "Punjab Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Dhruv Jurel",
+    "previous_team": "Rajasthan Royals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Lhuan-dre Pretorius",
+    "previous_team": "Rajasthan Royals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jitesh Sharma",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Jordan Cox",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Phil Salt",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Heinrich Klaasen",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Ishan Kishan",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  },
+  {
+    "name": "Salil Arora",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg"
+  }
+]

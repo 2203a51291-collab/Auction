@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Virat Kohli",
+    "role": "Batsman",
+    "base_price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Virat_Kohli.jpg"
+  },
+  {
+    "name": "Rohit Sharma",
+    "role": "Batsman",
+    "base_price": 9,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rohit_Sharma_2024.jpg"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "role": "Bowler",
+    "base_price": 9,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Jasprit_Bumrah.jpg"
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "role": "All-rounder",
+    "base_price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Ravindra_Jadeja.jpg"
+  },
+  {
+    "name": "MS Dhoni",
+    "role": "Wicketkeeper",
+    "base_price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d0/MS_Dhoni.jpg"
+  },
+  {
+    "name": "Hardik Pandya",
+    "role": "All-rounder",
+    "base_price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Hardik_Pandya_2017.jpg"
+  },
+  {
+    "name": "KL Rahul",
+    "role": "Wicketkeeper",
+    "base_price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/KL_Rahul.jpg"
+  },
+  {
+    "name": "Yuzvendra Chahal",
+    "role": "Bowler",
+    "base_price": 7,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Yuzvendra_Chahal_2023.jpg"
+  }
+]

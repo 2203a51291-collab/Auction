@@ -1,0 +1,2252 @@
+[
+  {
+    "name": "Aman Khan",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d4/The_Deputy_Prime_Minister_visits_St_Mungo%27s_temporary_housing_hostel_in_Southwark_04_%28cropped%29.jpg/330px-The_Deputy_Prime_Minister_visits_St_Mungo%27s_temporary_housing_hostel_in_Southwark_04_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ayush Mhatre",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jamie Overton",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Jamie_Overton.jpg/330px-Jamie_Overton.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1994)"
+  },
+  {
+    "name": "Prashant Veer",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ramakrishna Ghosh",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shivam Dube",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Shivam_Dube_in_PMO_New_Delhi.jpg/330px-Shivam_Dube_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shreyas Gopal",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Rajasthan_Royals_player_Shreyas_Gopal_in_a_post-match_presentation_during_2019_Indian_Premier_League.png/330px-Rajasthan_Royals_player_Shreyas_Gopal_in_a_post-match_presentation_during_2019_Indian_Premier_League.png",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Zak Foulkes",
+    "previous_team": "Chennai Super Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 2002)"
+  },
+  {
+    "name": "Ajay Mandal",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ashutosh Sharma",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Axar Patel",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/Axar_Patel_in_PMO_New_Delhi.jpg/330px-Axar_Patel_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Madhav Tiwari",
+    "previous_team": "Delhi Capitals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Glenn Phillips",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1996)"
+  },
+  {
+    "name": "Jason Holder",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Jason_Holder.jpg/330px-Jason_Holder.jpg",
+    "is_foreigner": true,
+    "country_hint": "Barbadian cricketer and West Indies former captain (born 1991)"
+  },
+  {
+    "name": "Manav Suthar",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Nishant Sindhu",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Rahul Tewatia",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Rashid Khan",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Rashid_Khan.jpg/330px-Rashid_Khan.jpg",
+    "is_foreigner": true,
+    "country_hint": "Afghan cricketer (born 1998)"
+  },
+  {
+    "name": "Washington Sundar",
+    "previous_team": "Gujarat Titans",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Washington_Sundar.jpg/330px-Washington_Sundar.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Anukul Roy",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Cameron Green",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Cameron_Green_fielding_Boxing_Day_2022_%28cropped%29.jpg/330px-Cameron_Green_fielding_Boxing_Day_2022_%28cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1999)"
+  },
+  {
+    "name": "Daksh Kamra",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Rachin Ravindra",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1999)"
+  },
+  {
+    "name": "Sunil Narine",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Sunil_Narine.jpg/330px-Sunil_Narine.jpg",
+    "is_foreigner": true,
+    "country_hint": "Trinidadian cricketer (born 1988)"
+  },
+  {
+    "name": "Arshin Kulkarni",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Foreign"
+  },
+  {
+    "name": "Mitchell Marsh",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mitchell_Marsh.jpg/330px-Mitchell_Marsh.jpg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1991)"
+  },
+  {
+    "name": "Shahbaz Ahmed",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Shabaz_Ahmed_Senior.jpg/330px-Shabaz_Ahmed_Senior.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Wanindu Hasaranga",
+    "previous_team": "Lucknow Super Giants",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Waniya.jpg/330px-Waniya.jpg",
+    "is_foreigner": true,
+    "country_hint": "Sri Lankan cricketer (born 1997)"
+  },
+  {
+    "name": "Atharva Ankolekar",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Corbin Bosch",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer"
+  },
+  {
+    "name": "Hardik Pandya",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Hardik_Pandya_in_PMO_New_Delhi.jpg/330px-Hardik_Pandya_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Mayank Rawat",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Mitchell Santner",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1992)"
+  },
+  {
+    "name": "Naman Dhir",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "List of cricketers"
+  },
+  {
+    "name": "Raj Bawa",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Tilak Varma",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Will Jacks",
+    "previous_team": "Mumbai Indians",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/4_20_Will_Jacks.jpg/330px-4_20_Will_Jacks.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1998)"
+  },
+  {
+    "name": "Azmatullah Omarzai",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Afghan cricketer"
+  },
+  {
+    "name": "Cooper Connolly",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 2003)"
+  },
+  {
+    "name": "Marco Jansen",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Marco_Jansen_2022.jpg/330px-Marco_Jansen_2022.jpg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 2000)"
+  },
+  {
+    "name": "Marcus Stoinis",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/2018.01.21.15.22.25-Stoinis_%2839081521620%29.jpg/330px-2018.01.21.15.22.25-Stoinis_%2839081521620%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1989)"
+  },
+  {
+    "name": "Musheer Khan",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shashank Singh",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Suryansh Shedge",
+    "previous_team": "Punjab Kings",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Donovan Ferreira",
+    "previous_team": "Rajasthan Royals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 1998)"
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "previous_team": "Rajasthan Royals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg/330px-PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Sam Curran",
+    "previous_team": "Rajasthan Royals",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/The_Prime_Minister_welcomes_the_World_Cup_winning_cricketers_%2852764650104%29_-_Sam_Curran_%28cropped%29.jpg/330px-The_Prime_Minister_welcomes_the_World_Cup_winning_cricketers_%2852764650104%29_-_Sam_Curran_%28cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1998)"
+  },
+  {
+    "name": "Jacob Bethell",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 2003)"
+  },
+  {
+    "name": "Kanishk Chouhan",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Krunal Pandya",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Krunal_Pandya_and_Hardik_Pandya_%28cropped%29_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Mangesh Yadav",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Romario Shepherd",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Guyanese cricketer (born 1994)"
+  },
+  {
+    "name": "Venkatesh Iyer",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Venkatesh_Iyer.png/330px-Venkatesh_Iyer.png",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Vihaan Malhotra",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Abhishek Sharma",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Brydon Carse",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/1_24_Brydon_Carse.jpg/330px-1_24_Brydon_Carse.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1995)"
+  },
+  {
+    "name": "Harsh Dubey",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jack Edwards",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Jack_Edwards_at_2025_SXSW_London_01.jpg/330px-Jack_Edwards_at_2025_SXSW_London_01.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Kamindu Mendis",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Sri Lankan cricketer (born 1998)"
+  },
+  {
+    "name": "Liam Livingstone",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1993)"
+  },
+  {
+    "name": "Nitish Kumar Reddy",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Nitish_Kumar_Reddy_BGT_2024_%28cropped%29_2.jpg/330px-Nitish_Kumar_Reddy_BGT_2024_%28cropped%29_2.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shivam Mavi",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "All-rounder",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Dewald Brevis",
+    "previous_team": "Chennai Super Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 2003)"
+  },
+  {
+    "name": "Matthew Short",
+    "previous_team": "Chennai Super Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1995)"
+  },
+  {
+    "name": "Sarfaraz Khan",
+    "previous_team": "Chennai Super Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Sarfaraz_Khan.jpg/330px-Sarfaraz_Khan.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ben Duckett",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/3_31_Another_four_%28Ben_Duckett_cropped%29.jpg/330px-3_31_Another_four_%28Ben_Duckett_cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1994)"
+  },
+  {
+    "name": "David Miller",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Karun Nair",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Karun_nair_With_Rashid_Zirak.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Nitish Rana",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Pathum Nissanka",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Sri Lankan cricketer (born 1998)"
+  },
+  {
+    "name": "Prithvi Shaw",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Prithvi_shaw.png/330px-Prithvi_shaw.png",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Sahil Parakh",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Sameer Rizvi",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Sameer_rizvi_With_Rashid_Zirak.jpg/330px-Sameer_rizvi_With_Rashid_Zirak.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Tristan Stubbs",
+    "previous_team": "Delhi Capitals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 2000)"
+  },
+  {
+    "name": "M Shahrukh Khan",
+    "previous_team": "Gujarat Titans",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/Shahrukh_Khan.jpg/330px-Shahrukh_Khan.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Sai Sudharsan",
+    "previous_team": "Gujarat Titans",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shubman Gill",
+    "previous_team": "Gujarat Titans",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Shubman_Gill_2023_%28cropped%29.jpg/120px-Shubman_Gill_2023_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ajinkya Rahane",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ajinkya_Rahane_2016_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Angkrish Raghuvanshi",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Finn Allen",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1999)"
+  },
+  {
+    "name": "Manish Pandey",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Manish_Pandey_%283%29.jpg/330px-Manish_Pandey_%283%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Rahul Tripathi",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ramandeep Singh",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Rinku Singh",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Rovman Powell",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Jamaican cricketer (born 1993)"
+  },
+  {
+    "name": "Sarthak Ranjan",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Abdul Samad",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Aiden Markram",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Aiden_Markram_%28cropped%29.jpg/330px-Aiden_Markram_%28cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 1994)"
+  },
+  {
+    "name": "Akshat Raghuwanshi",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ayush Badoni",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Himmat Singh",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Himmat_Singh_statue.jpg/330px-Himmat_Singh_statue.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Matthew Breetzke",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 1998)"
+  },
+  {
+    "name": "Mukul Choudhary",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Danish Malewar",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Rohit Sharma",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Sherfane Rutherford",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Suryakumar Yadav",
+    "previous_team": "Mumbai Indians",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Suryakumar_Yadav_in_PMO_New_Delhi.jpg/330px-Suryakumar_Yadav_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Harnoor Singh",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Mitchell Owen",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 2001)"
+  },
+  {
+    "name": "Nehal Wadhera",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Priyansh Arya",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Pyla Avinash",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Shreyas Iyer",
+    "previous_team": "Punjab Kings",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Shreyas_Iyer_snapped_at_the_airport_%28Cropped%29.jpg/330px-Shreyas_Iyer_snapped_at_the_airport_%28Cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Aman Rao",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Foreign"
+  },
+  {
+    "name": "Ravi Singh",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Riyan Parag",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shimron Hetmyer",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Shimron_Hetmyer.jpg/330px-Shimron_Hetmyer.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Shubham Dubey",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Vaibhav Sooryavanshi",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Vaibhav_Suryavanshi_meets_PM_Modi.jpg/330px-Vaibhav_Suryavanshi_meets_PM_Modi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Yashasvi Jaiswal",
+    "previous_team": "Rajasthan Royals",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Yashasvi_Jaiswal_in_PMO_New_Delhi.jpg/330px-Yashasvi_Jaiswal_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Devdutt Padikkal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Devdutt_Paddikal_%28cropped%29.jpg/330px-Devdutt_Paddikal_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Rajat Patidar",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Tim David",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1996)"
+  },
+  {
+    "name": "Virat Kohli",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg/330px-Virat_Kohli_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Aniket Verma",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ravichandran Smaran",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Travis Head",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Batsman",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Travis_Head_bowling_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_03_%28cropped%29.jpg/330px-Travis_Head_bowling_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_03_%28cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1993)"
+  },
+  {
+    "name": "Akeal Hosein",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Anshul Kamboj",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Gurjapneet Singh",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Khaleel Ahmed",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/2_29_Khaleel_mugshot.jpg/330px-2_29_Khaleel_mugshot.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Matt Henry",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Matt_Henry.jpg/330px-Matt_Henry.jpg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1991)"
+  },
+  {
+    "name": "Mukesh Choudhary",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Nathan Ellis",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1994)"
+  },
+  {
+    "name": "Noor Ahmad",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Afghan cricketer (born 2005)"
+  },
+  {
+    "name": "Rahul Chahar",
+    "previous_team": "Chennai Super Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Auqib Nabi",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Dushmantha Chameera",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Sri Lankan cricketer (born 1992)"
+  },
+  {
+    "name": "Kuldeep Yadav",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Kuldeep_Yadav_in_PMO_New_Delhi.jpg/330px-Kuldeep_Yadav_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Kyle Jamieson",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Kyle_Jamieson_2015_%28cropped%29.jpg/330px-Kyle_Jamieson_2015_%28cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1994)"
+  },
+  {
+    "name": "Lungi Ngidi",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Lungi_Ngidi_2022.jpg/330px-Lungi_Ngidi_2022.jpg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 1996)"
+  },
+  {
+    "name": "Mitchell Starc",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Mitchell_Starc_2023.jpg/330px-Mitchell_Starc_2023.jpg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1990)"
+  },
+  {
+    "name": "Mukesh Kumar",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "T Natarajan",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/T_Natarajan.jpg/330px-T_Natarajan.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Tripurana Vijay",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Foreign"
+  },
+  {
+    "name": "Vipraj Nigam",
+    "previous_team": "Delhi Capitals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Arshad Khan",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ashok Sharma",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Gurnoor Brar",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ishant Sharma",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Ishant_Sharma_4.jpg/330px-Ishant_Sharma_4.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jayant Yadav",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Kagiso Rabada",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Rabada.jpg/330px-Rabada.jpg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 1995)"
+  },
+  {
+    "name": "Luke Wood",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Topics referred to by the same term"
+  },
+  {
+    "name": "Mohammed Siraj",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Mohammad_Siraj_%28cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Mohammad_Siraj_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Prasidh Krishna",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Prithvi Raj",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/The_President%2C_Smt._Pratibha_Devisingh_Patil_presenting_the_Padma_Vibhushan_to_Shri_P.R.S._Oberoi%2C_at_an_Investiture-I_Ceremony%2C_at_Rashtrapati_Bhavan%2C_in_New_Delhi_on_May_05%2C_2008.jpg/330px-thumbnail.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Sai Kishore",
+    "previous_team": "Gujarat Titans",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/4_15_Sai_Kishore.jpg/330px-4_15_Sai_Kishore.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Akash Deep",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Blessing Muzarabani",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Zimbabwean cricketer"
+  },
+  {
+    "name": "Harshit Rana",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Kartik Tyagi",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Matheesha Pathirana",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Sri Lankan cricketer (born 2002)"
+  },
+  {
+    "name": "Prashant Solanki",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Umran Malik",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/93/Umran_Malik_in_GGM.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Vaibhav Arora",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Varun Chakravarthy",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Akash Singh",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Anrich Nortje",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer"
+  },
+  {
+    "name": "Arjun Tendulkar",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/Sachin_Tendulkar_family_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Avesh Khan",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Digvesh Rathi",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Manimaran Siddharth",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Mayank Yadav",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Mohammed Shami",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Mohammed_Shami_Arjuna_Award_%28cropped%29.jpg/330px-Mohammed_Shami_Arjuna_Award_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Mohsin Khan",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Naman Tiwari",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Prince Yadav",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Foreign"
+  },
+  {
+    "name": "AM Ghazanfar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ashwani Kumar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Deepak Chahar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Deepak_Chahar.jpg/330px-Deepak_Chahar.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Mayank Markande",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Mohd Izhar",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Raghu Sharma",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Shardul Thakur",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Trent Boult",
+    "previous_team": "Mumbai Indians",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/2018.02.03.22.23.14-AUSvNZL_T20_AUS_innings%2C_SCG_%2839533156665%29.jpg/330px-2018.02.03.22.23.14-AUSvNZL_T20_AUS_innings%2C_SCG_%2839533156665%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1989)"
+  },
+  {
+    "name": "Arshdeep Singh",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Arshdeep_Singh_Family_%28Cropped%29.jpg/330px-Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Arshdeep_Singh_Family_%28Cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ben Dwarshuis",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1994)"
+  },
+  {
+    "name": "Harpreet Brar",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Lockie Ferguson",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Lockie_Ferguson.jpg/330px-Lockie_Ferguson.jpg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1991)"
+  },
+  {
+    "name": "Praveen Dubey",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Vijaykumar Vyshak",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Vishal Nishad",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Xavier Bartlett",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Yash Thakur",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Yuzvendra Chahal",
+    "previous_team": "Punjab Kings",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Yuzvendra_Chahal_in_PMO_New_Delhi.jpg/330px-Yuzvendra_Chahal_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Adam Milne",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Brijesh Sharma",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Jofra Archer",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Jofra_Archer_%283%29.jpg/120px-Jofra_Archer_%283%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "Barbadian and English cricketer (born 1995)"
+  },
+  {
+    "name": "Kuldeep Sen",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Kwena Maphaka",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Nandre Burger",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ravi Bishnoi",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Sandeep Sharma",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Sushant Mishra",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Tushar Deshpande",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Tushar_Deshpande.jpg/330px-Tushar_Deshpande.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Vignesh Puthur",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Yash Raj Punja",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Yudhvir Singh",
+    "previous_team": "Rajasthan Royals",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Abhinandan Singh",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Bhuvneshwar Kumar",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg/330px-Bhuvneshwar_kumar_With_Rashid_Zirak_%28Bhuvneshwar_Kumar_cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jacob Duffy",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/1_01_Jacob_Duffy.jpg/330px-1_01_Jacob_Duffy.jpg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1994)"
+  },
+  {
+    "name": "Josh Hazlewood",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Nuwan Thushara",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Rasikh Salam",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Satvik Deswal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Suyash Sharma",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Suyash_Sharma.png",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Swapnil Singh",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Vicky Ostwal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/en/thumb/4/41/Flag_of_India.svg/330px-Flag_of_India.svg.png",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Yash Dayal",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Amit Kumar",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/53/Amit_Kumar_attending_Durga_Puja_in_2021.jpg/250px-Amit_Kumar_attending_Durga_Puja_in_2021.jpg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Eshan Malinga",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Harshal Patel",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jaydev Unadkat",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/2_09_Jaydev_Unadkat_1.jpg/330px-2_09_Jaydev_Unadkat_1.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Krains Fuletra",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Onkar Tarmale",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Pat Cummins",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Pat_Cummins_fielding_Ashes_2021_%28cropped%29.jpg/330px-Pat_Cummins_fielding_Ashes_2021_%28cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "Australian cricketer (born 1993)"
+  },
+  {
+    "name": "Praful Hinge",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Sakib Hussain",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Shivang Kumar",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Zeeshan Ansari",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Bowler",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Kartik Sharma",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "MS Dhoni",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg/330px-MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ruturaj Gaikwad",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Ruturaj_Gaikwad.jpeg/330px-Ruturaj_Gaikwad.jpeg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Sanju Samson",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Sanju_Samson_in_PMO_New_Delhi.jpg/330px-Sanju_Samson_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Urvil Patel",
+    "previous_team": "Chennai Super Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Abishek Porel",
+    "previous_team": "Delhi Capitals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "KL Rahul",
+    "previous_team": "Delhi Capitals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/KL_Rahul_at_Femina_Miss_India_2018_Grand_Finale_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Anuj Rawat",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jos Buttler",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Jos_Buttler_in_2023.jpg/330px-Jos_Buttler_in_2023.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1990)"
+  },
+  {
+    "name": "Kumar Kushagra",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Tom Banton",
+    "previous_team": "Gujarat Titans",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 1998)"
+  },
+  {
+    "name": "Tejasvi Dahiya",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Tim Seifert",
+    "previous_team": "Kolkata Knight Riders",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "New Zealand cricketer (born 1994)"
+  },
+  {
+    "name": "Josh Inglis",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/95/Josh_Inglis_The_Test_clip.png/330px-Josh_Inglis_The_Test_clip.png",
+    "is_foreigner": true,
+    "country_hint": "English-born Australian cricketer (born 1995)"
+  },
+  {
+    "name": "Nicholas Pooran",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": true,
+    "country_hint": "Trinidadian cricketer (born 1995)"
+  },
+  {
+    "name": "Rishabh Pant",
+    "previous_team": "Lucknow Super Giants",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Rishabh_Pant.jpg/330px-Rishabh_Pant.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Quinton de Kock",
+    "previous_team": "Mumbai Indians",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Robin Minz",
+    "previous_team": "Mumbai Indians",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ryan Rickelton",
+    "previous_team": "Mumbai Indians",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/2_40_Ryan_Rickleton.jpg/330px-2_40_Ryan_Rickleton.jpg",
+    "is_foreigner": true,
+    "country_hint": "South African cricketer (born 1996)"
+  },
+  {
+    "name": "Prabhsimran Singh",
+    "previous_team": "Punjab Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Vishnu Vinod",
+    "previous_team": "Punjab Kings",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Dhruv Jurel",
+    "previous_team": "Rajasthan Royals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Lhuan-dre Pretorius",
+    "previous_team": "Rajasthan Royals",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Jitesh Sharma",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Jordan Cox",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/JordanCox.jpg/330px-JordanCox.jpg",
+    "is_foreigner": true,
+    "country_hint": "English cricketer (born 2000)"
+  },
+  {
+    "name": "Phil Salt",
+    "previous_team": "Royal Challengers Bengaluru",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/2_02_Phil_Salt.jpg/330px-2_02_Phil_Salt.jpg",
+    "is_foreigner": true,
+    "country_hint": "Welsh cricketer (born 1996)"
+  },
+  {
+    "name": "Heinrich Klaasen",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Ishan Kishan",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  },
+  {
+    "name": "Salil Arora",
+    "previous_team": "Sunrisers Hyderabad",
+    "role": "Wicketkeeper",
+    "base_price": 1,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/No-Image-Placeholder.svg",
+    "is_foreigner": false,
+    "country_hint": "Unknown"
+  }
+]
