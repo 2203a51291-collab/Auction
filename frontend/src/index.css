@@ -28,3 +28,386 @@ h3 {
   font-family: 'Bebas Neue', sans-serif;
   letter-spacing: 0.03em;
 }
+
+.sold-celebration-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.unsold-celebration-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.sold-celebration-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 50%, rgba(255, 196, 84, 0.34), transparent 42%),
+    radial-gradient(circle at 50% 100%, rgba(19, 13, 40, 0.95), rgba(4, 7, 20, 0.98));
+  animation: soldFadePulse 2.2s ease-out forwards;
+}
+
+.unsold-celebration-vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 20%, rgba(160, 198, 255, 0.18), transparent 38%),
+    linear-gradient(180deg, rgba(6, 16, 33, 0.88), rgba(3, 8, 21, 0.98));
+  animation: unsoldFadeDrop 2s ease-out forwards;
+}
+
+.sold-celebration-beams {
+  position: absolute;
+  width: 160vmax;
+  height: 160vmax;
+  background:
+    conic-gradient(
+      from 0deg,
+      rgba(255, 206, 61, 0.15) 0deg,
+      rgba(255, 206, 61, 0) 22deg,
+      rgba(88, 214, 255, 0.13) 60deg,
+      rgba(88, 214, 255, 0) 88deg,
+      rgba(255, 206, 61, 0.16) 130deg,
+      rgba(255, 206, 61, 0) 160deg,
+      rgba(88, 214, 255, 0.12) 220deg,
+      rgba(88, 214, 255, 0) 248deg,
+      rgba(255, 206, 61, 0.14) 300deg,
+      rgba(255, 206, 61, 0) 330deg,
+      rgba(255, 206, 61, 0.15) 360deg
+    );
+  filter: blur(2px);
+  animation: soldSpin 2.2s linear forwards;
+}
+
+.unsold-celebration-rain {
+  position: absolute;
+  inset: -20% -15%;
+  background-image:
+    repeating-linear-gradient(
+      -24deg,
+      rgba(126, 166, 223, 0) 0px,
+      rgba(126, 166, 223, 0) 16px,
+      rgba(126, 166, 223, 0.22) 17px,
+      rgba(126, 166, 223, 0.22) 19px
+    );
+  animation: unsoldRain 1.6s linear forwards;
+}
+
+.sold-celebration-shockwave {
+  position: absolute;
+  width: 12vmin;
+  height: 12vmin;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 225, 130, 0.9);
+  box-shadow: 0 0 32px rgba(255, 193, 61, 0.7);
+  opacity: 0;
+  animation: soldShockwave 0.9s ease-out 0.06s forwards;
+}
+
+.sold-celebration-cracks {
+  position: absolute;
+  width: 88vmin;
+  height: 88vmin;
+  opacity: 0;
+  background:
+    linear-gradient(67deg, transparent 47%, rgba(255, 255, 255, 0.86) 49%, transparent 51%),
+    linear-gradient(-61deg, transparent 44%, rgba(255, 244, 212, 0.85) 46%, transparent 48%),
+    linear-gradient(15deg, transparent 30%, rgba(255, 255, 255, 0.75) 31%, transparent 33%),
+    linear-gradient(-14deg, transparent 62%, rgba(255, 255, 255, 0.72) 63%, transparent 65%);
+  mix-blend-mode: screen;
+  transform: scale(0.5);
+  animation: soldCrackBurst 0.85s ease-out 0.1s forwards;
+}
+
+.unsold-celebration-shards {
+  position: absolute;
+  width: 94vmin;
+  height: 94vmin;
+  opacity: 0;
+  background:
+    linear-gradient(102deg, transparent 48%, rgba(191, 213, 255, 0.55) 49%, transparent 50%),
+    linear-gradient(-30deg, transparent 57%, rgba(209, 225, 255, 0.45) 58%, transparent 59%),
+    linear-gradient(24deg, transparent 40%, rgba(165, 191, 233, 0.48) 41%, transparent 42%);
+  mix-blend-mode: screen;
+  transform: scale(0.7);
+  animation: unsoldShatter 0.8s ease-out 0.08s forwards;
+}
+
+.sold-celebration-card {
+  position: relative;
+  width: min(90vw, 660px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 26px;
+  text-align: center;
+  padding: 28px 22px;
+  background:
+    linear-gradient(150deg, rgba(7, 17, 36, 0.94) 15%, rgba(13, 24, 48, 0.96) 55%, rgba(5, 11, 27, 0.95) 100%);
+  box-shadow:
+    0 20px 60px rgba(0, 0, 0, 0.55),
+    inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+  animation: soldCardIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.unsold-celebration-card {
+  position: relative;
+  width: min(88vw, 620px);
+  border: 1px solid rgba(186, 214, 255, 0.25);
+  border-radius: 26px;
+  text-align: center;
+  padding: 24px 20px;
+  background: linear-gradient(165deg, rgba(8, 17, 34, 0.93), rgba(10, 23, 45, 0.97));
+  box-shadow:
+    0 18px 54px rgba(0, 0, 0, 0.58),
+    inset 0 0 0 1px rgba(210, 228, 255, 0.08);
+  animation: unsoldCardIn 0.42s cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
+}
+
+.sold-celebration-tag {
+  margin: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  color: #ffd36e;
+  letter-spacing: 0.18em;
+}
+
+.unsold-celebration-tag {
+  margin: 0;
+  font-family: 'Bebas Neue', sans-serif;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+  color: #b7d2ff;
+  letter-spacing: 0.17em;
+}
+
+.sold-celebration-title {
+  margin: 6px 0 0;
+  font-size: clamp(2rem, 8vw, 4.8rem);
+  line-height: 1;
+  color: #ffffff;
+  text-wrap: balance;
+}
+
+.unsold-celebration-title {
+  margin: 6px 0 0;
+  font-size: clamp(2rem, 8vw, 4.4rem);
+  line-height: 1;
+  color: #ecf4ff;
+  text-wrap: balance;
+}
+
+.sold-celebration-subtitle {
+  margin: 4px 0 0;
+  color: #7de5ff;
+  font-size: clamp(1rem, 3.3vw, 1.6rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.unsold-celebration-subtitle {
+  margin: 8px 0 0;
+  color: #9fbde6;
+  font-size: clamp(0.95rem, 3vw, 1.35rem);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+}
+
+.sold-celebration-price {
+  margin: 12px 0 0;
+  color: #f8f2d4;
+  font-size: clamp(1.6rem, 6vw, 3.4rem);
+  font-weight: 800;
+}
+
+.sold-celebration-particles {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.unsold-celebration-particles {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+.sold-celebration-particles span {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: radial-gradient(circle, #fff 0%, #ffd26a 45%, #ff6f3d 100%);
+  transform: rotate(var(--angle)) translateY(0);
+  opacity: 0;
+  animation: soldParticleBlast 1.15s ease-out var(--delay) forwards;
+}
+
+.unsold-celebration-particles span {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  background: linear-gradient(140deg, #e7f1ff, #86a8dd);
+  transform: rotate(var(--angle)) translateY(0) scale(0.7);
+  opacity: 0;
+  animation: unsoldParticleFall 1.1s ease-out var(--delay) forwards;
+}
+
+@keyframes soldCardIn {
+  0% {
+    transform: translateY(20px) scale(0.94);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes soldFadePulse {
+  0% {
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.98;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes soldSpin {
+  0% {
+    transform: scale(0.95) rotate(0deg);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: scale(1.16) rotate(170deg);
+    opacity: 0;
+  }
+}
+
+@keyframes soldCrackBurst {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  42% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.18);
+  }
+}
+
+@keyframes soldShockwave {
+  0% {
+    transform: scale(0.2);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(18);
+    opacity: 0;
+  }
+}
+
+@keyframes soldParticleBlast {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(0) scale(0.4);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(calc(var(--distance) * -1)) scale(1.05);
+  }
+}
+
+@keyframes unsoldCardIn {
+  0% {
+    transform: translateY(-14px) scale(0.96);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes unsoldFadeDrop {
+  0% {
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes unsoldRain {
+  0% {
+    transform: translateY(-8%) scale(1.05);
+    opacity: 0;
+  }
+  18% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateY(8%) scale(1.02);
+    opacity: 0;
+  }
+}
+
+@keyframes unsoldShatter {
+  0% {
+    opacity: 0;
+    transform: scale(0.7) rotate(0deg);
+  }
+  36% {
+    opacity: 0.92;
+    transform: scale(1) rotate(-2deg);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.2) rotate(-6deg);
+  }
+}
+
+@keyframes unsoldParticleFall {
+  0% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(0) scale(0.4);
+  }
+  24% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: rotate(var(--angle)) translateY(var(--distance)) scale(0.9);
+  }
+}

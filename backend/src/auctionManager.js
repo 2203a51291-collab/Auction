@@ -1,10 +1,16 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { generateRoomId, shuffleArray, normalizeRole, clampBid } from './utils.js'
+import { db } from './db.js'
 
-const RECONNECT_WINDOW_MS = 60 * 1000
+const RECONNECT_WINDOW_MS = 3 * 60 * 1000
 const BID_TIMER_SECONDS = 10
 const FOREIGNER_LIMIT = 8
+const ROOM_CLEANUP_MS = 5 * 60 * 1000 // Delete ended rooms after 5 minutes
+const MAX_TRACKED_ROOMS = 3
+const RECOVERY_FLUSH_MS = 5000
+const RECOVERY_PRUNE_MS = 60 * 1000
+const HISTORY_RETENTION_MS = 2 * 24 * 60 * 60 * 1000
 
 function playerKey(player) {
   return `${player?.name || ''}::${player?.role || ''}`
@@ -74,6 +80,54 @@ export class AuctionManager {
     this.rooms = new Map()
     this.socketIndex = new Map()
     this.playersPool = safeReadPlayers()
+    this.cleanupInterval = setInterval(() => this.cleanupEndedRooms(), 30 * 1000) // Run cleanup every 30s
+    this.recoveryFlushInterval = setInterval(() => this.flushRecoverableRooms(), RECOVERY_FLUSH_MS)
+    this.lastRecoveryPruneAt = 0
+  }
+
+  flushRecoverableRooms() {
+    const now = Date.now()
+
+    for (const room of this.rooms.values()) {
+      if (room.status === 'ended') {
+        continue
+      }
+
+      const snapshot = this.serializeRoomForRecovery(room)
+      db.saveRoomRecovery(snapshot)
+    }
+
+    if (now - this.lastRecoveryPruneAt >= RECOVERY_PRUNE_MS) {
+      db.pruneRoomRecoveries(10)
+      this.lastRecoveryPruneAt = now
+    }
+  }
+
+  cleanupEndedRooms() {
+    const now = Date.now()
+    for (const [roomId, room] of this.rooms.entries()) {
+      if (room.status === 'ended' && room.endedAt && now - room.endedAt > ROOM_CLEANUP_MS) {
+        this.stopTimer(room)
+        this.rooms.delete(roomId)
+      }
+    }
+    // Also cleanup old rooms from database (keep for 2 days)
+    db.cleanupOldRooms(HISTORY_RETENTION_MS)
+  }
+
+  destroy() {
+    if (this.cleanupInterval) {
+      clearInterval(this.cleanupInterval)
+    }
+    if (this.recoveryFlushInterval) {
+      clearInterval(this.recoveryFlushInterval)
+    }
+    // Clean up all remaining rooms
+    for (const room of this.rooms.values()) {
+      this.stopTimer(room)
+    }
+    this.rooms.clear()
+    this.socketIndex.clear()
   }
 
   createRoom({ user, teamName }) {
@@ -116,18 +170,144 @@ export class AuctionManager {
     room.teams.set(user.userId, this.makeTeamState(normalizedTeam))
     this.rooms.set(roomId, room)
     this.socketIndex.set(user.socketId, { roomId, userId: user.userId })
+    this.enforceRoomLimit(roomId)
+    db.trimAuctionHistoryToLimit(MAX_TRACKED_ROOMS)
 
     return roomId
   }
 
-  joinRoom({ roomId, user, teamName }) {
+  enforceRoomLimit(preserveRoomId) {
+    while (this.rooms.size > MAX_TRACKED_ROOMS) {
+      const oldest = Array.from(this.rooms.values())
+        .filter((room) => room.id !== preserveRoomId)
+        .sort((a, b) => (a.createdAt || 0) - (b.createdAt || 0))[0]
+
+      if (!oldest) return
+      this.deleteRoomCompletely(oldest.id)
+    }
+  }
+
+  deleteRoomCompletely(roomId) {
     const room = this.rooms.get(roomId)
-    if (!room) {
-      return { error: 'Room not found' }
+    if (room) {
+      this.stopTimer(room)
+
+      for (const user of room.users.values()) {
+        this.clearDisconnectTimeout(user)
+        if (user.socketId) {
+          this.socketIndex.delete(user.socketId)
+        }
+      }
+
+      this.broadcastToRoom(roomId, 'roomClosed', {
+        roomId,
+        reason: 'Room was removed because only the latest 3 rooms are retained.'
+      })
+
+      this.rooms.delete(roomId)
     }
 
-    if (room.status !== 'lobby') {
-      return { error: 'Auction already started' }
+    db.deleteRoomRecovery(roomId)
+    db.deleteRoom(roomId)
+  }
+
+  serializeRoomForRecovery(room) {
+    return {
+      id: room.id,
+      hostUserId: room.hostUserId,
+      createdAt: room.createdAt,
+      status: room.status,
+      config: room.config,
+      users: Array.from(room.users.values()).map((user) => ({
+        userId: user.userId,
+        name: user.name,
+        email: user.email,
+        image: user.image,
+        teamName: user.teamName,
+        connected: Boolean(user.connected)
+      })),
+      teams: Array.from(room.teams.entries()).map(([userId, team]) => ({
+        userId,
+        team
+      })),
+      players: room.players,
+      currentPlayerIndex: room.currentPlayerIndex,
+      currentPlayer: room.currentPlayer,
+      highestBid: room.highestBid,
+      highestBidder: room.highestBidder,
+      timerRemaining: room.timerRemaining,
+      isPaused: room.isPaused,
+      auctionRound: room.auctionRound,
+      reauctionDone: room.reauctionDone,
+      unsoldPlayers: room.unsoldPlayers,
+      soldPlayers: room.soldPlayers,
+      endedAt: room.endedAt || null
+    }
+  }
+
+  deserializeRecoveredRoom(snapshot) {
+    const room = {
+      id: snapshot.id,
+      hostUserId: snapshot.hostUserId,
+      createdAt: snapshot.createdAt,
+      status: snapshot.status,
+      config: snapshot.config,
+      users: new Map(),
+      teams: new Map(),
+      players: snapshot.players || [],
+      currentPlayerIndex: Number.isFinite(snapshot.currentPlayerIndex) ? snapshot.currentPlayerIndex : -1,
+      currentPlayer: snapshot.currentPlayer || null,
+      highestBid: snapshot.highestBid || null,
+      highestBidder: snapshot.highestBidder || null,
+      timerRemaining: Number.isFinite(snapshot.timerRemaining) ? snapshot.timerRemaining : BID_TIMER_SECONDS,
+      isPaused: snapshot.status === 'running' ? true : Boolean(snapshot.isPaused),
+      auctionRound: snapshot.auctionRound || 1,
+      reauctionDone: Boolean(snapshot.reauctionDone),
+      timerInterval: null,
+      unsoldPlayers: snapshot.unsoldPlayers || [],
+      soldPlayers: snapshot.soldPlayers || [],
+      endedAt: snapshot.endedAt || null
+    }
+
+    for (const user of snapshot.users || []) {
+      room.users.set(user.userId, {
+        ...user,
+        connected: false,
+        socketId: null,
+        disconnectTimeout: null
+      })
+    }
+
+    for (const entry of snapshot.teams || []) {
+      room.teams.set(entry.userId, entry.team)
+    }
+
+    return room
+  }
+
+  async restoreRoomFromRecovery(roomId) {
+    try {
+      const snapshot = await db.getRoomRecovery(roomId)
+      if (!snapshot?.id) return null
+
+      const room = this.deserializeRecoveredRoom(snapshot)
+      this.rooms.set(roomId, room)
+      db.deleteRoomRecovery(roomId)
+      return room
+    } catch (error) {
+      console.error('Failed to restore room from recovery:', error.message)
+      return null
+    }
+  }
+
+  async joinRoom({ roomId, user, teamName }) {
+    let room = this.rooms.get(roomId)
+    if (!room) {
+      room = await this.restoreRoomFromRecovery(roomId)
+    }
+
+    if (!room) {
+      return { error: 'Room not found' }
     }
 
     const normalizedTeam = (teamName || `${user.name} XI`).trim()
@@ -146,6 +326,10 @@ export class AuctionManager {
       return { ok: true }
     }
 
+    if (room.status !== 'lobby') {
+      return { error: 'Auction already started' }
+    }
+
     room.users.set(user.userId, {
       ...user,
       teamName: normalizedTeam,
@@ -160,8 +344,12 @@ export class AuctionManager {
     return { ok: true }
   }
 
-  reconnectUser({ roomId, userId, socketId }) {
-    const room = this.rooms.get(roomId)
+  async reconnectUser({ roomId, userId, socketId }) {
+    let room = this.rooms.get(roomId)
+    if (!room) {
+      room = await this.restoreRoomFromRecovery(roomId)
+    }
+
     if (!room) return { error: 'Room not found' }
 
     const user = room.users.get(userId)
@@ -214,23 +402,91 @@ export class AuctionManager {
     if (!user) return
 
     this.clearDisconnectTimeout(user)
-    room.users.delete(userId)
-    room.teams.delete(userId)
-
-    if (room.hostUserId === userId) {
-      const nextHost = room.users.values().next().value
-      room.hostUserId = nextHost ? nextHost.userId : null
-    }
+    user.connected = false
+    user.socketId = null
 
     if (room.highestBidder === userId) {
       room.highestBidder = null
       room.highestBid = room.currentPlayer ? room.currentPlayer.base_price : null
     }
 
-    if (!room.users.size) {
+    const anyConnected = Array.from(room.users.values()).some((participant) => participant.connected)
+    if (!anyConnected) {
       this.stopTimer(room)
+      if (room.status === 'running') {
+        room.isPaused = true
+      }
+
+      const snapshot = this.serializeRoomForRecovery(room)
+      db.saveRoomRecovery(snapshot)
+      db.pruneRoomRecoveries(3)
       this.rooms.delete(roomId)
     }
+  }
+
+  leaveRoom({ roomId, userId, socketId }) {
+    const room = this.rooms.get(roomId)
+    if (!room) return { error: 'Room not found' }
+
+    const user = room.users.get(userId)
+    if (!user) return { error: 'User not found in room' }
+
+    this.clearDisconnectTimeout(user)
+
+    if (socketId) {
+      this.socketIndex.delete(socketId)
+    }
+    if (user.socketId) {
+      this.socketIndex.delete(user.socketId)
+    }
+
+    room.users.delete(userId)
+    room.teams.delete(userId)
+
+    if (room.highestBidder === userId) {
+      room.highestBidder = null
+      room.highestBid = room.currentPlayer ? room.currentPlayer.base_price : null
+    }
+
+    if (room.users.size === 0) {
+      this.stopTimer(room)
+
+      if (room.status === 'running') {
+        room.isPaused = true
+        const snapshot = this.serializeRoomForRecovery(room)
+        db.saveRoomRecovery(snapshot)
+        db.pruneRoomRecoveries(3)
+      }
+
+      if (room.status === 'ended' || room.status === 'running') {
+        db.saveRoom(room.id, room)
+      }
+
+      if (room.status === 'lobby') {
+        db.deleteRoomRecovery(roomId)
+        db.deleteRoom(roomId)
+      }
+
+      this.rooms.delete(roomId)
+      return { ok: true, roomClosed: true }
+    }
+
+    if (room.hostUserId === userId) {
+      room.hostUserId = room.users.keys().next().value
+      this.broadcastToRoom(roomId, 'hostChanged', { hostUserId: room.hostUserId })
+    }
+
+    this.broadcastToRoom(roomId, 'userLeft', {
+      userId,
+      name: user.name
+    })
+
+    db.saveRoom(room.id, room)
+    for (const [teamUserId, team] of room.teams.entries()) {
+      db.saveTeam(room.id, teamUserId, team)
+    }
+
+    return { ok: true, roomClosed: false }
   }
 
   startAuction({ roomId, userId, config }) {
@@ -277,6 +533,9 @@ export class AuctionManager {
         Wicketkeeper: 0
       }
     })
+
+    // Ensure parent auction row exists before team/sold/unsold child table writes.
+    db.saveRoom(room.id, room)
 
     this.moveToNextPlayer(room)
     this.broadcastRoomState(roomId)
@@ -378,10 +637,7 @@ export class AuctionManager {
           unsoldCount: room.unsoldPlayers.length
         })
       } else {
-        room.status = 'ended'
-        room.currentPlayer = null
-        this.broadcastToRoom(room.id, 'auctionEnded', { teams: this.serializeTeams(room) })
-        this.broadcastRoomState(room.id)
+        this.finalizeAuction(room)
         return
       }
     }
@@ -403,12 +659,22 @@ export class AuctionManager {
     this.stopTimer(room)
 
     room.timerInterval = setInterval(() => {
-      room.timerRemaining -= 1
-      this.broadcastToRoom(room.id, 'timerUpdate', { timerRemaining: room.timerRemaining })
-      this.broadcastRoomState(room.id)
+      try {
+        room.timerRemaining -= 1
+        this.broadcastToRoom(room.id, 'timerUpdate', { timerRemaining: room.timerRemaining })
+        this.broadcastRoomState(room.id)
 
-      if (room.timerRemaining <= 0) {
-        this.handlePlayerTimerEnd(room)
+        if (room.timerRemaining <= 0) {
+          this.handlePlayerTimerEnd(room)
+        }
+      } catch (error) {
+        console.error(`Timer loop failed for room ${room.id}:`, error.message)
+        room.isPaused = true
+        this.stopTimer(room)
+        this.broadcastToRoom(room.id, 'roomWarning', {
+          message: 'Auction paused due to a server issue. Please resume from host controls.'
+        })
+        this.broadcastRoomState(room.id)
       }
     }, 1000)
   }
@@ -437,6 +703,15 @@ export class AuctionManager {
 
       room.unsoldPlayers = room.unsoldPlayers.filter((player) => playerKey(player) !== currentPlayerKey)
 
+      // Persist sold player and updated team to database
+      db.saveSoldPlayer(room.id, {
+        ...room.currentPlayer,
+        soldPrice: room.highestBid,
+        soldTo: winningUserId,
+        soldToTeam: team.teamName
+      })
+      db.saveTeam(room.id, winningUserId, team)
+
       this.broadcastToRoom(room.id, 'playerSold', {
         player: room.currentPlayer,
         soldPrice: room.highestBid,
@@ -446,6 +721,8 @@ export class AuctionManager {
     } else {
       if (!room.unsoldPlayers.some((player) => playerKey(player) === currentPlayerKey)) {
         room.unsoldPlayers.push({ ...room.currentPlayer })
+        // Persist unsold player to database
+        db.saveUnsoldPlayer(room.id, room.currentPlayer)
       }
 
       this.broadcastToRoom(room.id, 'playerUnsold', {
@@ -552,6 +829,35 @@ export class AuctionManager {
     return { ok: true }
   }
 
+  completeAuction({ roomId, userId }) {
+    const room = this.rooms.get(roomId)
+    if (!room) return { error: 'Room not found' }
+    if (room.hostUserId !== userId) return { error: 'Only host can complete auction' }
+    if (room.status === 'ended') return { error: 'Auction already ended' }
+
+    this.finalizeAuction(room)
+    return { ok: true }
+  }
+
+  finalizeAuction(room) {
+    this.stopTimer(room)
+    room.status = 'ended'
+    room.endedAt = Date.now()
+    room.currentPlayer = null
+    room.highestBid = null
+    room.highestBidder = null
+    room.isPaused = true
+
+    // Persist final auction state to database
+    db.saveRoom(room.id, room)
+    for (const [userId, team] of room.teams.entries()) {
+      db.saveTeam(room.id, userId, team)
+    }
+
+    this.broadcastToRoom(room.id, 'auctionEnded', { teams: this.serializeTeams(room) })
+    this.broadcastRoomState(room.id)
+  }
+
   serializeTeams(room) {
     return Array.from(room.teams.entries()).map(([userId, team]) => ({
       userId,
@@ -604,6 +910,50 @@ export class AuctionManager {
     if (room.timerInterval) {
       clearInterval(room.timerInterval)
       room.timerInterval = null
+    }
+  }
+
+  async getDashboardAuctionOptions(limit = 3) {
+    const liveCurrent = Array.from(this.rooms.values())
+      .filter((room) => room.status !== 'ended')
+      .sort((a, b) => (b.createdAt || 0) - (a.createdAt || 0))
+      .map((room) => ({
+        roomId: room.id,
+        status: room.status,
+        hostUserId: room.hostUserId,
+        updatedAt: new Date().toISOString(),
+        source: 'memory',
+        joinable: true
+      }))
+
+    let dbOptions = { currentAuctions: [], completedAuctions: [] }
+    try {
+      dbOptions = await db.getAuctionOptions(limit)
+    } catch (error) {
+      console.error('Failed to fetch dashboard auction options:', error.message)
+    }
+
+    const currentMap = new Map()
+    for (const item of liveCurrent) {
+      currentMap.set(item.roomId, item)
+    }
+    for (const item of dbOptions.currentAuctions || []) {
+      if (!currentMap.has(item.roomId)) {
+        currentMap.set(item.roomId, item)
+      }
+    }
+
+    const currentAuctions = Array.from(currentMap.values())
+      .sort((a, b) => String(b.updatedAt || '').localeCompare(String(a.updatedAt || '')))
+      .slice(0, limit)
+
+    const completedAuctions = (dbOptions.completedAuctions || [])
+      .sort((a, b) => String(b.endedAt || b.updatedAt || '').localeCompare(String(a.endedAt || a.updatedAt || '')))
+      .slice(0, limit)
+
+    return {
+      currentAuctions,
+      completedAuctions
     }
   }
 }

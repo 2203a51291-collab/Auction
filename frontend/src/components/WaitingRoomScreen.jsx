@@ -7,7 +7,7 @@ const defaultConfig = {
   shuffle: true
 }
 
-export default function WaitingRoomScreen({ userId, roomState, onStartAuction }) {
+export default function WaitingRoomScreen({ userId, roomState, onStartAuction, onLeaveAuction }) {
   const [config, setConfig] = useState(defaultConfig)
   const isHost = roomState.hostUserId === userId
 
@@ -96,6 +96,14 @@ export default function WaitingRoomScreen({ userId, roomState, onStartAuction })
             disabled={!isHost}
           >
             {isHost ? 'Start Auction' : 'Waiting for host'}
+          </button>
+
+          <button
+            type="button"
+            className="mt-3 w-full rounded-xl bg-rose-400 px-4 py-3 font-bold text-slate-950"
+            onClick={onLeaveAuction}
+          >
+            Exit Auction
           </button>
         </div>
       </div>

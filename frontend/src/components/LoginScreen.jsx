@@ -1,52 +1,90 @@
-import { useEffect, useMemo } from 'react'
-import { jwtDecode } from 'jwt-decode'
+import { useMemo, useState } from 'react'
+import { hasSupabaseAuthConfig, mapSupabaseUser, supabase } from '../lib/supabase'
 
-const clientId = import.meta.env.VITE_GOOGLE_CLIENT_ID
+const enableGoogleAuth = import.meta.env.VITE_SUPABASE_GOOGLE_ENABLED === 'true'
 
 export default function LoginScreen({ onLogin, onError }) {
+  const [mode, setMode] = useState('signin')
+  const [name, setName] = useState('')
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const [loading, setLoading] = useState(false)
+
   const disabledReason = useMemo(() => {
-    if (!clientId) return 'Missing VITE_GOOGLE_CLIENT_ID in frontend .env'
-    if (!window.google?.accounts?.id) return 'Google Identity Services did not load'
+    if (!hasSupabaseAuthConfig) {
+      return 'Missing VITE_SUPABASE_URL or VITE_SUPABASE_ANON_KEY in frontend/.env'
+    }
     return ''
   }, [])
 
-  useEffect(() => {
-    if (!clientId) {
-      onError('Set VITE_GOOGLE_CLIENT_ID in frontend/.env')
+  const handlePasswordAuth = async (event) => {
+    event.preventDefault()
+
+    if (!supabase) {
+      onError('Supabase not configured in frontend/.env')
       return
     }
 
-    if (!window.google?.accounts?.id) {
-      onError('Google script missing. Check index.html')
-      return
-    }
+    setLoading(true)
 
-    window.google.accounts.id.initialize({
-      client_id: clientId,
-      callback: (response) => {
-        try {
-          const decoded = jwtDecode(response.credential)
-          const user = {
-            userId: decoded.sub,
-            name: decoded.name,
-            email: decoded.email,
-            image: decoded.picture
+    try {
+      if (mode === 'signup') {
+        const { data, error } = await supabase.auth.signUp({
+          email,
+          password,
+          options: {
+            data: {
+              name: name.trim() || undefined
+            }
           }
+        })
 
-          onLogin(user)
-        } catch {
-          onError('Failed to decode Google credential')
+        if (error) {
+          onError(error.message)
+          return
         }
+
+        if (data.user) {
+          onLogin(mapSupabaseUser(data.user))
+        } else {
+          onError('Sign-up successful. Check your email if confirmation is enabled.')
+        }
+
+        return
+      }
+
+      const { data, error } = await supabase.auth.signInWithPassword({ email, password })
+      if (error) {
+        onError(error.message)
+        return
+      }
+
+      onLogin(mapSupabaseUser(data.user))
+    } finally {
+      setLoading(false)
+    }
+  }
+
+  const handleGoogleAuth = async () => {
+    if (!supabase) {
+      onError('Supabase not configured in frontend/.env')
+      return
+    }
+
+    setLoading(true)
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: 'google',
+      options: {
+        redirectTo: window.location.origin
       }
     })
 
-    window.google.accounts.id.renderButton(document.getElementById('google-signin-btn'), {
-      theme: 'filled_blue',
-      size: 'large',
-      text: 'continue_with',
-      shape: 'pill'
-    })
-  }, [onError, onLogin])
+    if (error) {
+      onError(error.message)
+    }
+
+    setLoading(false)
+  }
 
   return (
     <section className="mx-auto grid min-h-screen max-w-5xl items-center gap-8 px-4 py-10 md:grid-cols-2">
@@ -63,11 +101,73 @@ export default function LoginScreen({ onLogin, onError }) {
 
       <div className="rounded-3xl border border-white/10 bg-slate-900/70 p-8 shadow-2xl backdrop-blur">
         <h2 className="text-xl font-bold text-white">Login</h2>
-        <p className="mt-2 text-sm text-slate-300">Use Google Identity Services to continue.</p>
+        <p className="mt-2 text-sm text-slate-300">Use Supabase Auth to continue.</p>
 
-        <div className="mt-6 flex min-h-[56px] items-center">
-          <div id="google-signin-btn" />
+        <div className="mt-4 flex gap-2">
+          <button
+            type="button"
+            onClick={() => setMode('signin')}
+            className={`rounded-lg px-3 py-2 text-sm ${mode === 'signin' ? 'bg-cyan-300 text-slate-950' : 'bg-slate-800 text-white'}`}
+          >
+            Sign In
+          </button>
+          <button
+            type="button"
+            onClick={() => setMode('signup')}
+            className={`rounded-lg px-3 py-2 text-sm ${mode === 'signup' ? 'bg-cyan-300 text-slate-950' : 'bg-slate-800 text-white'}`}
+          >
+            Sign Up
+          </button>
         </div>
+
+        <form className="mt-4 space-y-3" onSubmit={handlePasswordAuth}>
+          {mode === 'signup' ? (
+            <input
+              value={name}
+              onChange={(event) => setName(event.target.value)}
+              placeholder="Display name"
+              className="w-full rounded-lg border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-white outline-none"
+            />
+          ) : null}
+
+          <input
+            type="email"
+            value={email}
+            onChange={(event) => setEmail(event.target.value)}
+            placeholder="Email"
+            required
+            className="w-full rounded-lg border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-white outline-none"
+          />
+
+          <input
+            type="password"
+            value={password}
+            onChange={(event) => setPassword(event.target.value)}
+            placeholder="Password"
+            minLength={6}
+            required
+            className="w-full rounded-lg border border-slate-700 bg-slate-950/60 px-3 py-2 text-sm text-white outline-none"
+          />
+
+          <button
+            type="submit"
+            disabled={Boolean(disabledReason) || loading}
+            className="w-full rounded-lg bg-cyan-300 px-3 py-2 text-sm font-semibold text-slate-950 disabled:opacity-60"
+          >
+            {loading ? 'Please wait...' : mode === 'signup' ? 'Create account' : 'Sign in'}
+          </button>
+        </form>
+
+        {enableGoogleAuth ? (
+          <button
+            type="button"
+            onClick={handleGoogleAuth}
+            disabled={Boolean(disabledReason) || loading}
+            className="mt-3 w-full rounded-lg bg-white px-3 py-2 text-sm font-semibold text-slate-900 disabled:opacity-60"
+          >
+            Continue with Google (Supabase)
+          </button>
+        ) : null}
 
         {disabledReason && <p className="mt-4 text-sm text-rose-300">{disabledReason}</p>}
       </div>

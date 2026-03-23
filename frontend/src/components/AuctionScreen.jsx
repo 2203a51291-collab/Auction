@@ -9,9 +9,11 @@ export default function AuctionScreen({
   onPause,
   onResume,
   onToggleReauction,
-  onSkipPlayer
+  onSkipPlayer,
+  onCompleteAuction,
+  onLeaveAuction,
+  auctionCelebration
 }) {
-
   const auction = roomState.auction
   const player = auction.currentPlayer
   const isHost = roomState.hostUserId === user.userId
@@ -41,6 +43,61 @@ export default function AuctionScreen({
 
   return (
     <section className="mx-auto max-w-7xl px-4 py-6">
+      {auctionCelebration ? (
+        <div
+          className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-overlay' : 'unsold-celebration-overlay'}`}
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <div
+            className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-vignette' : 'unsold-celebration-vignette'}`}
+          />
+          <div
+            className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-beams' : 'unsold-celebration-rain'}`}
+          />
+          {auctionCelebration.type === 'sold' ? <div className="sold-celebration-shockwave" /> : null}
+          <div
+            className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-cracks' : 'unsold-celebration-shards'}`}
+          />
+          <div
+            className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-particles' : 'unsold-celebration-particles'}`}
+            aria-hidden="true"
+          >
+            {Array.from({ length: 18 }).map((_, index) => (
+              <span
+                key={`particle-${auctionCelebration.id}-${index}`}
+                style={{
+                  '--angle': `${index * 20}deg`,
+                  '--delay': `${(index % 6) * 0.04}s`,
+                  '--distance': `${140 + (index % 5) * 24}px`
+                }}
+              />
+            ))}
+          </div>
+
+          <div className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-card' : 'unsold-celebration-card'}`}>
+            <p className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-tag' : 'unsold-celebration-tag'}`}>
+              {auctionCelebration.type === 'sold' ? 'SOLD' : 'UNSOLD'}
+            </p>
+            <h2
+              className={`${auctionCelebration.type === 'sold' ? 'sold-celebration-title' : 'unsold-celebration-title'}`}
+            >
+              {auctionCelebration.name}
+            </h2>
+            {auctionCelebration.type === 'sold' ? (
+              <>
+                <p className="sold-celebration-subtitle">to {auctionCelebration.soldToTeam}</p>
+                <p className="sold-celebration-price">{formatCrAmount(auctionCelebration.soldPrice)}</p>
+              </>
+            ) : (
+              <p className="unsold-celebration-subtitle">
+                {auctionCelebration.skippedByHost ? 'Skipped By Host' : 'No Final Bid'}
+              </p>
+            )}
+          </div>
+        </div>
+      ) : null}
+
       <div className="grid gap-4 lg:grid-cols-[1.5fr_1fr]">
         <div className="rounded-3xl bg-slate-900/80 p-6">
           <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
@@ -54,9 +111,10 @@ export default function AuctionScreen({
 
           <div className="grid gap-6 md:grid-cols-[200px_1fr]">
             <img
+              key={`current-${roomState.roomId}-${auction.currentPlayerIndex}-${player.name}`}
               src={player.image}
               alt={player.name}
-              className="h-48 w-48 rounded-2xl object-cover ring-4 ring-cyan-300/30"
+              className="h-48 w-48 rounded-2xl bg-slate-950 p-1 object-contain ring-4 ring-cyan-300/30"
             />
             <div>
               <h3 className="text-5xl font-extrabold text-white">{player.name}</h3>
@@ -84,13 +142,21 @@ export default function AuctionScreen({
 
             {auction.isPaused ? <p className="mt-2 text-xs text-rose-300">Auction paused by host</p> : null}
 
+            <button
+              type="button"
+              onClick={onLeaveAuction}
+              className="mt-3 w-full rounded-xl bg-rose-400 px-4 py-2 text-sm font-bold text-slate-950"
+            >
+              Exit Auction
+            </button>
+
             {isHost ? (
-              <div className="mt-3 flex gap-2">
+              <div className="mt-3 flex flex-wrap gap-2">
                 {auction.isPaused ? (
                   <button
                     type="button"
                     onClick={onResume}
-                    className="w-full rounded-lg bg-emerald-400 px-4 py-2 text-sm font-bold text-slate-950"
+                    className="min-w-32 flex-1 rounded-lg bg-emerald-400 px-4 py-2 text-sm font-bold text-slate-950"
                   >
                     Resume
                   </button>
@@ -98,7 +164,7 @@ export default function AuctionScreen({
                   <button
                     type="button"
                     onClick={onPause}
-                    className="w-full rounded-lg bg-amber-300 px-4 py-2 text-sm font-bold text-slate-950"
+                    className="min-w-32 flex-1 rounded-lg bg-amber-300 px-4 py-2 text-sm font-bold text-slate-950"
                   >
                     Pause
                   </button>
@@ -107,7 +173,7 @@ export default function AuctionScreen({
                 <button
                   type="button"
                   onClick={() => onToggleReauction(!roomState.config?.reauctionUnsold)}
-                  className="w-full rounded-lg bg-cyan-300 px-4 py-2 text-sm font-bold text-slate-950"
+                  className="min-w-40 flex-1 rounded-lg bg-cyan-300 px-4 py-2 text-sm font-bold text-slate-950"
                 >
                   Unsold Re-Auction: {roomState.config?.reauctionUnsold ? 'ON' : 'OFF'}
                 </button>
@@ -115,9 +181,17 @@ export default function AuctionScreen({
                 <button
                   type="button"
                   onClick={onSkipPlayer}
-                  className="w-full rounded-lg bg-rose-300 px-4 py-2 text-sm font-bold text-slate-950"
+                  className="min-w-32 flex-1 rounded-lg bg-rose-300 px-4 py-2 text-sm font-bold text-slate-950"
                 >
                   Skip Player
+                </button>
+
+                <button
+                  type="button"
+                  onClick={onCompleteAuction}
+                  className="min-w-36 flex-1 rounded-lg bg-red-500 px-4 py-2 text-sm font-bold text-white"
+                >
+                  Complete Auction
                 </button>
               </div>
             ) : null}
@@ -175,9 +249,10 @@ export default function AuctionScreen({
                 className="w-24 shrink-0 rounded-lg bg-slate-950/80 p-2 text-center"
               >
                 <img
+                  key={`unsold-${roomState.roomId}-${unsoldPlayer.name}-${unsoldPlayer.role}`}
                   src={unsoldPlayer.image}
                   alt={unsoldPlayer.name}
-                  className="mx-auto h-12 w-12 rounded object-cover"
+                  className="mx-auto h-12 w-12 rounded bg-slate-900 object-contain"
                 />
                 <p className="mt-1 line-clamp-2 text-[10px] font-semibold text-white">{unsoldPlayer.name}</p>
                 <p className="text-[10px] text-cyan-200">{unsoldPlayer.role}</p>

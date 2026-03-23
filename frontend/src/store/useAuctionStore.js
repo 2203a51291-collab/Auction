@@ -4,6 +4,21 @@ const USER_STORAGE_KEY = 'ipl-auction-user'
 const ROOM_STORAGE_KEY = 'ipl-auction-room-id'
 const TEAM_STORAGE_KEY = 'ipl-auction-team-name'
 
+function generateGuestUser() {
+  const userId =
+    typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function'
+      ? crypto.randomUUID()
+      : `guest-${Date.now()}`
+  const shortId = userId.slice(0, 6).toUpperCase()
+
+  return {
+    userId,
+    name: `Guest ${shortId}`,
+    email: `guest-${shortId.toLowerCase()}@local.auction`,
+    image: `https://api.dicebear.com/8.x/initials/svg?seed=Guest+${shortId}`
+  }
+}
+
 function readJson(key) {
   try {
     const value = localStorage.getItem(key)
@@ -14,7 +29,16 @@ function readJson(key) {
 }
 
 export const useAuctionStore = create((set) => ({
-  user: readJson(USER_STORAGE_KEY),
+  user: (() => {
+    const savedUser = readJson(USER_STORAGE_KEY)
+    if (savedUser?.userId) {
+      return savedUser
+    }
+
+    const guestUser = generateGuestUser()
+    localStorage.setItem(USER_STORAGE_KEY, JSON.stringify(guestUser))
+    return guestUser
+  })(),
   roomId: localStorage.getItem(ROOM_STORAGE_KEY) || '',
   teamName: localStorage.getItem(TEAM_STORAGE_KEY) || '',
   roomState: null,

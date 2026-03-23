@@ -1,0 +1,66 @@
+[
+  {
+    "name": "Virat Kohli",
+    "role": "Batsman",
+    "base_price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Virat_Kohli_in_PMO_New_Delhi.jpg",
+    "is_foreigner": true,
+    "country_hint": "Virat Kohli"
+  },
+  {
+    "name": "Rohit Sharma",
+    "role": "Batsman",
+    "base_price": 9,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Prime_Minister_Of_Bharat_Shri_Narendra_Damodardas_Modi_with_Shri_Rohit_Gurunath_Sharma_%28Cropped%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "Rohit Sharma"
+  },
+  {
+    "name": "Jasprit Bumrah",
+    "role": "Bowler",
+    "base_price": 9,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Jasprit_Bumrah_in_PMO_New_Delhi.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Ravindra Jadeja",
+    "role": "All-rounder",
+    "base_price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/PM_Shri_Narendra_Modi_with_Ravindra_Jadeja_%28Cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "MS Dhoni",
+    "role": "Wicketkeeper",
+    "base_price": 10,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/MS_Dhoni_%28Prabhav_%2723_-_RiGI_2023%29.jpg",
+    "is_foreigner": true,
+    "country_hint": "MS Dhoni"
+  },
+  {
+    "name": "Hardik Pandya",
+    "role": "All-rounder",
+    "base_price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Hardik_Pandya_in_PMO_New_Delhi.jpg",
+    "is_foreigner": true,
+    "country_hint": "Hardik Pandya"
+  },
+  {
+    "name": "KL Rahul",
+    "role": "Wicketkeeper",
+    "base_price": 8,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/KL_Rahul_at_Femina_Miss_India_2018_Grand_Finale_%28cropped%29.jpg",
+    "is_foreigner": false,
+    "country_hint": "India"
+  },
+  {
+    "name": "Yuzvendra Chahal",
+    "role": "Bowler",
+    "base_price": 7,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Yuzvendra_Chahal_in_PMO_New_Delhi.jpg",
+    "is_foreigner": true,
+    "country_hint": "Yuzvendra Chahal"
+  }
+]

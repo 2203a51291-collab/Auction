@@ -38,7 +38,12 @@ export default function ResultsScreen({ roomState, onBackToLobby }) {
                             key={`${player.name}-${player.soldPrice}`}
                             className="flex items-center gap-2 rounded-lg bg-slate-950/70 p-2"
                           >
-                            <img src={player.image} alt={player.name} className="h-8 w-8 rounded object-cover" />
+                            <img
+                              src={player.image}
+                              alt={player.name}
+                              className="h-8 w-8 rounded bg-slate-900 object-contain"
+                            />
+
                             <span>
                               {player.name} {player.is_foreigner ? '✈' : ''} - {formatCrAmount(player.soldPrice)}
                             </span>

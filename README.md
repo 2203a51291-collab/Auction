@@ -4,8 +4,8 @@ A multiplayer IPL-style auction application built from scratch with:
 
 - Frontend: React (Vite) + Tailwind CSS + Zustand
 - Backend: Node.js + Express + Socket.IO
-- Storage: In-memory only (no database)
-- Auth: Google Identity Services (GIS)
+- Storage: Supabase Postgres (via Supabase API)
+- Auth: Supabase Auth (email/password and Google OAuth)
 
 ## Folder Structure
 
@@ -49,8 +49,9 @@ Auction/
 
 ## Features Implemented
 
-- Google login using GIS, JWT decode in frontend
-- User profile extraction: `sub`, `name`, `email`, `picture`
+- Supabase Auth login (email/password)
+- Optional Google login via Supabase OAuth provider
+- User profile extraction from Supabase session user
 - User state persisted in localStorage + Zustand
 - Create room / join room by Room ID
 - Team name selection per user
@@ -87,15 +88,27 @@ Server -> Client:
 - `auctionEnded`
 - `userDisconnect`
 
-## Google Identity Setup
+## Supabase Setup
 
-1. Create OAuth Web Client in Google Cloud Console.
-2. Add your frontend origin (for local: `http://localhost:5173`).
-3. Put client ID in `frontend/.env`:
+1. Create a Supabase project.
+2. In Supabase SQL Editor, run [backend/supabase/schema.sql](backend/supabase/schema.sql).
+3. Copy your project URL and keys.
+
+Frontend env (frontend/.env):
 
 ```env
-VITE_GOOGLE_CLIENT_ID=your_google_client_id.apps.googleusercontent.com
 VITE_BACKEND_URL=http://localhost:4000
+VITE_SUPABASE_URL=https://your-project-ref.supabase.co
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+Backend env (backend/.env):
+
+```env
+PORT=4000
+FRONTEND_URL=http://localhost:5173
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
 ```
 
 ## Backend Setup
@@ -166,7 +179,8 @@ Frontend (Vercel):
 - Output directory: `dist`
 - Env vars:
   - `VITE_BACKEND_URL=https://your-render-backend.onrender.com`
-  - `VITE_GOOGLE_CLIENT_ID=...`
+  - `VITE_SUPABASE_URL=https://your-project-ref.supabase.co`
+  - `VITE_SUPABASE_ANON_KEY=...`
 
 Backend (Render):
 
@@ -176,14 +190,16 @@ Backend (Render):
 - Env vars:
   - `PORT=4000`
   - `FRONTEND_URL=https://your-vercel-app.vercel.app`
+  - `SUPABASE_URL=https://your-project-ref.supabase.co`
+  - `SUPABASE_SERVICE_ROLE_KEY=...`
 
 Render Web Service supports WebSockets, so Socket.IO works.
 
 ## Notes
 
-- This project intentionally uses in-memory storage only.
-- Restarting backend clears rooms and auction progress.
-- For production-grade persistence, add Redis/Postgres later.
+- Active auctions are still kept in memory for real-time speed.
+- Auction state and events are persisted to Supabase.
+- Long-term cleanup removes old ended auctions automatically.
 
 ## One-Tunnel Friend Testing (No Deployment)
 
